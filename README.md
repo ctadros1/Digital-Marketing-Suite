@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/mark.svg" width="88" height="88" alt="Digital Marketing Suite mark">
+
 # 📈 Digital Marketing Suite
 
 ### An agency-grade advertising & copywriting brain for Claude
@@ -14,10 +16,19 @@
 
 ![Modules](https://img.shields.io/badge/Frameworks-9-success?style=flat-square)
 ![Focus](https://img.shields.io/badge/Focus-Direct%20Response-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Actively%20Expanding-brightgreen?style=flat-square)
 ![PRs](https://img.shields.io/badge/PRs-Welcome-orange?style=flat-square)
 
 </div>
+
+<p align="center">
+  <a href="#-whats-inside">Frameworks</a> ·
+  <a href="#-how-it-works">Workflow</a> ·
+  <a href="#-install">Install</a> ·
+  <a href="#-usage-examples">Examples</a> ·
+  <a href="#-contributing">Contribute</a>
+</p>
+
+![Five stages of the Digital Marketing Suite workflow, from diagnosis through sales feedback](assets/funnel-map.svg)
 
 ---
 
@@ -41,15 +52,15 @@ Nine self-contained frameworks, each a complete operating manual for one part of
 
 | # | Framework | What it does |
 |---|-----------|--------------|
-| 🔍 | **Ad Strategy Diagnostic** | Pinpoints *why* a campaign is underperforming and what to fix first — before spending a dollar on new creative. |
-| 👤 | **Customer Avatar** | Builds a usable buyer profile: situation, fears, desires, beliefs, and the real language they use. |
-| 🗣️ | **Messaging Argument Builder** | Turns customer insight into persuasive arguments, angles, and objection handling — marketing as debate at scale. |
-| 🧭 | **Channel Selection** | Decides where to advertise *first* (demand capture vs. demand creation) and in what sequence. |
-| 🎨 | **Ad Creative Strategy** | Designs creative that earns the *right* click, repels poor-fit prospects, and sets accurate expectations. |
-| 🖥️ | **Landing Page Review** | Audits pages for message match, friction, and conversion — selling the next step, not everything at once. |
-| ✅ | **Lead Qualification** | Engineers forms, scoring, and routing to balance lead *volume* against lead *quality*. |
-| 📊 | **Funnel Forecasting** | Models spend → leads → bookings → sales → profit, exposes assumptions, and finds the highest-leverage metric. |
-| 🔁 | **Sales Feedback Loop** | Feeds real sales-call, no-show, and closing data back into ads, pages, forms, and scripts. |
+| 🔍 | **[Ad Strategy Diagnostic](references/AD_STRATEGY_DIAGNOSTIC.md)** | Pinpoints *why* a campaign is underperforming and what to fix first — before spending a dollar on new creative. |
+| 👤 | **[Customer Avatar](references/CUSTOMER_AVATAR.md)** | Builds a usable buyer profile: situation, fears, desires, beliefs, and the real language they use. |
+| 🗣️ | **[Messaging Argument Builder](references/MESSAGING_ARGUMENT_BUILDER.md)** | Turns customer insight into persuasive arguments, angles, and objection handling — marketing as debate at scale. |
+| 🧭 | **[Channel Selection](references/CHANNEL_SELECTION.md)** | Decides where to advertise *first* (demand capture vs. demand creation) and in what sequence. |
+| 🎨 | **[Ad Creative Strategy](references/AD_CREATIVE_STRATEGY.md)** | Designs creative that earns the *right* click, repels poor-fit prospects, and sets accurate expectations. |
+| 🖥️ | **[Landing Page Review](references/LANDING_PAGE_REVIEW.md)** | Audits pages for message match, friction, and conversion — selling the next step, not everything at once. |
+| ✅ | **[Lead Qualification](references/LEAD_QUALIFICATION.md)** | Engineers forms, scoring, and routing to balance lead *volume* against lead *quality*. |
+| 📊 | **[Funnel Forecasting](references/FUNNEL_FORECASTING.md)** | Models spend → leads → bookings → sales → profit, exposes assumptions, and finds the highest-leverage metric. |
+| 🔁 | **[Sales Feedback Loop](references/SALES_FEEDBACK_LOOP.md)** | Feeds real sales-call, no-show, and closing data back into ads, pages, forms, and scripts. |
 
 ---
 
@@ -88,7 +99,7 @@ The frameworks aren't standalone — they form a single funnel. The included `SK
 Clone into your personal skills directory so it's available across every project:
 
 ```bash
-git clone https://github.com/ctadros1/digital-marketing-suite.git \
+git clone https://github.com/ctadros1/Digital-Marketing-Suite.git \
   ~/.claude/skills/digital-marketing-suite
 ```
 

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" role="img" aria-labelledby="title desc">
+  <title id="title">Digital Marketing Suite workflow</title><desc id="desc">Diagnose the campaign, understand the customer, plan message and channel, improve conversion, then feed sales outcomes back into the system.</desc>
+  <rect width="1100" height="300" rx="26" fill="#141c2c"/>
+  <g fill="#25334b"><rect x="30" y="66" width="186" height="153" rx="16"/><rect x="243" y="66" width="186" height="153" rx="16"/><rect x="456" y="66" width="186" height="153" rx="16"/><rect x="669" y="66" width="186" height="153" rx="16"/><rect x="882" y="66" width="186" height="153" rx="16"/></g>
+  <g fill="#ffbd8a" font-family="Arial,sans-serif" font-size="17" font-weight="700"><text x="51" y="104">01  DIAGNOSE</text><text x="264" y="104">02  UNDERSTAND</text><text x="477" y="104">03  PLAN</text><text x="690" y="104">04  CONVERT</text><text x="903" y="104">05  LEARN</text></g>
+  <g fill="#e7edf7" font-family="Arial,sans-serif" font-size="17"><text x="51" y="143">Find the bottleneck</text><text x="264" y="143">Know the customer</text><text x="477" y="143">Message + channel</text><text x="690" y="143">Page + qualification</text><text x="903" y="143">Forecast + sales</text><text x="903" y="168">feedback</text></g>
+  <g stroke="#ffbd8a" stroke-width="3" fill="none"><path d="M219 142h20m-9-8 9 8-9 8M432 142h20m-9-8 9 8-9 8M645 142h20m-9-8 9 8-9 8M858 142h20m-9-8 9 8-9 8"/></g>
+  <path d="M973 234v35H124v-35" fill="none" stroke="#8ab6df" stroke-width="2" stroke-dasharray="7 6"/><text x="450" y="287" fill="#8ab6df" font-family="Arial,sans-serif" font-size="16">Feedback informs the next diagnosis</text>
+</svg>
